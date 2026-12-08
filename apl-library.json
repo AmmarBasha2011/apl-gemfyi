@@ -1,0 +1,20 @@
+{
+  "name": "gemfyi",
+  "package": "gemfyi",
+  "version": "1.0.0",
+  "title": "مكتبة gemfyi للغة APL",
+  "description": "مكتبة gemfyi للغة APL. كلمات عربية للغة APL تلف حزمة gemfyi.",
+  "entry": "gemfyi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gemfyi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gemfyi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gemfyi"
+}
